@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHATNAWAZUNGU - Complete M-Pesa Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card card-no-top-border">
+    <div class="top-badge">&#128241;</div>
+    
+    <div class="center-title">
+      <h2>Complete Account Activation</h2>
+      <p>One-time activation fee via M-Pesa Pochi la Biashara</p>
+    </div>
+
+    <div class="summary-box">
+      <div class="summary-row">
+        <span class="summary-label">Payment Method</span>
+        <span class="summary-value">Pochi la Biashara</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">Phone Number</span>
+        <span class="summary-value">
+          <span id="pochiNumber">0113851672</span>
+          <button type="button" class="copy-btn" id="copyBtn" onclick="copyNumber()">Copy</button>
+        </span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">Registered Name</span>
+        <span class="summary-value">SAMUEL NJENGA WAITHAKA</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">Activation Fee</span>
+        <span class="summary-value text-green">Ksh 100.00</span>
+      </div>
+    </div>
+
+    <div class="instructions-box">
+      <div class="instructions-title">&#9432; How to Pay via Pochi la Biashara</div>
+      <ul class="instructions-list">
+        <li>1. Go to your <strong>M-Pesa Menu</strong> on your phone</li>
+        <li>2. Select <strong>Lipa na M-Pesa</strong> &rarr; <strong>Pochi la Biashara</strong></li>
+        <li>3. Enter Phone Number: <strong>0113851672</strong></li>
+        <li>4. Enter Amount: <strong>Ksh 100</strong></li>
+        <li>5. Confirm name is <strong>SAMUEL NJENGA WAITHAKA</strong> &amp; enter PIN</li>
+      </ul>
+    </div>
+
+    <form id="verifyForm">
+      <div class="form-group">
+        <label>Paste M-Pesa Confirmation Code</label>
+        <input type="text" id="mpesaCode" class="input-box" placeholder="e.g. QKH789XYZ1" style="text-transform: uppercase;" required>
+      </div>
+
+      <button type="submit" class="btn-primary">Verify &amp; Activate Account</button>
+      <button type="button" class="btn-secondary" onclick="window.location.href='index.html'">&larr; Go Back</button>
+    </form>
+  </div>
+
+  <script>
+    function copyNumber() {
+      const number = document.getElementById('pochiNumber').textContent;
+      navigator.clipboard.writeText(number).then(function() {
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = 'Copied!';
+        btn.style.backgroundColor = '#bbf7d0';
+        btn.style.color = '#15803d';
+        setTimeout(function() {
+          btn.textContent = 'Copy';
+          btn.style.backgroundColor = '#e5e7eb';
+          btn.style.color = '#1f2937';
+        }, 2000);
+      });
+    }
+
+    document.getElementById('verifyForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Invalid code');
+    });
+  </script>
+
+</body>
+</html>

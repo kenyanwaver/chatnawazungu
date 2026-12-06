@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHATNAWAZUNGU - Create Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="header-row">
+      <div class="app-icon">CNW</div>
+      <div class="header-text">
+        <h1>CHATNAWAZUNGU</h1>
+        <p>Connect &bull; Chat &bull; Earn via M-Pesa</p>
+      </div>
+    </div>
+
+    <!-- Clear Explanation Section -->
+    <div class="info-banner">
+      <h3>How It Works</h3>
+      <ul class="info-steps">
+        <li>&#10003; <strong>Create Profile:</strong> Set up your chat profile in 1 minute.</li>
+        <li>&#10003; <strong>Engage &amp; Chat:</strong> Connect with international members online.</li>
+        <li>&#10003; <strong>Fast M-Pesa Payouts:</strong> Withdraw earnings directly to your phone.</li>
+      </ul>
+    </div>
+
+    <form id="registerForm">
+      <div class="form-group">
+        <label>Username <span>(display name)</span></label>
+        <input type="text" id="username" class="input-box" placeholder="@ Your display name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" class="input-box" placeholder="you@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label>Phone &middot; M-PESA</label>
+        <input type="tel" id="phone" class="input-box" placeholder="07XXXXXXXX" required>
+      </div>
+
+      <div class="form-group">
+        <label>Country</label>
+        <select class="input-box">
+          <option value="Kenya">Kenya</option>
+          <option value="Uganda">Uganda</option>
+          <option value="Tanzania">Tanzania</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" class="input-box" placeholder="Min. 6 characters" required>
+      </div>
+
+      <div class="checkbox-box">
+        <input type="checkbox" id="terms" required>
+        <label for="terms" style="margin:0; font-weight:400;">
+          I agree to the <a href="#">Terms of Service</a> &amp; <a href="#">Community Guidelines</a>
+        </label>
+      </div>
+
+      <button type="submit" class="btn-primary">Continue to Activation &rarr;</button>
+    </form>
+
+    <div class="card-footer">
+      <span>&copy; 2026 CHATNAWAZUNGU</span>
+      <span>Have an account? <a href="#">Sign in &rarr;</a></span>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('registerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      window.location.href = 'payment.html';
+    });
+  </script>
+
+</body>
+</html>
